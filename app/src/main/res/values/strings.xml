@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">CleaarQuote</string>
+    <string name="home_title">Object detection</string>
+    <string name="home_subtitle">Pick a photo from your library or capture a new one. We will run on-device detection and draw boxes for every object the model finds.</string>
+    <string name="action_choose_library">Choose from library</string>
+    <string name="action_take_photo">Take photo</string>
+    <string name="label_original_image">Original image</string>
+    <string name="label_detection_image">Object detection image</string>
+    <string name="action_go_to_main">Go to main</string>
+    <string name="action_ok">OK</string>
+    <string name="error_title">Could not complete detection</string>
+    <string name="cd_original_thumbnail">Original photo preview</string>
+    <string name="cd_detection_result">Photo with detection overlays</string>
+</resources>
